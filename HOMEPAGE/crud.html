@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="email" placeholder="Email">
+    <input type="text" id="age" placeholder="Age">
+    <button onclick="addData()">Add</button>
+
+    <table id="tableData" border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Actions</th>
+        </tr>
+    </table>
+
+<script>
+    let data = [];
+    let editIndex = -1;
+
+    function addData() {
+        let name = document.getElementById('name').value;
+        let email = document.getElementById('email').value;
+        let age = document.getElementById('age').value;
+
+        if (name === "" || email === "" || age === "") {
+            alert("Please fill the data");
+            return;
+        }
+
+        if (editIndex === -1) {
+            data.push({name, email, age});
+        } else {
+            data[editIndex] = {name, email, age};
+            editIndex = -1;
+        }
+
+        document.getElementById('name').value = "";
+        document.getElementById('email').value = "";
+        document.getElementById('age').value = "";
+
+        renderData();
+    }
+
+    function renderData() {
+        let table = document.getElementById('tableData');
+        table.innerHTML = `
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Age</th>
+                <th>Actions</th>
+            </tr>
+        `;
+
+        data.forEach((item, i) => {
+            table.innerHTML += `
+                <tr>
+                    <td>${item.name}</td>
+                    <td>${item.email}</td>
+                    <td>${item.age}</td>
+                    <td>
+                        <button onclick="editData(${i})">Edit</button>
+                        <button onclick="deleteData(${i})">Delete</button>
+                    </td>
+                </tr>
+            `;
+        });
+    }
+
+    function editData(index) {
+        document.getElementById('name').value = data[index].name;
+        document.getElementById('email').value = data[index].email;
+        document.getElementById('age').value = data[index].age;
+        editIndex = index;
+    }
+
+    function deleteData(index) {
+        data.splice(index, 1);
+        renderData();
+    }
+</script>
+
+</body>
+</html>

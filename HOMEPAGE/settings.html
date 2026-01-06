@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+
+<body>
+
+<main>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h1>INVENTORY</h1>
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="items.html">Item</a></li>
+            <li><a class="active" href="#">Settings</a></li>
+            <li><a href="addItem.html">Add Items</a></li>
+        </ul>
+    </aside>
+
+    <!-- Content Area -->
+    <section class="content">
+
+        <h1 class="page-title">Settings</h1>
+
+        <!-- Profile Settings -->
+        <div class="settings-card">
+            <h2>Profile Settings</h2>
+
+            <label>Username</label>
+            <input type="text" id="username" placeholder="Enter username">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter email">
+
+            <label>Change Password</label>
+            <input type="password" id="password" placeholder="New password">
+
+            <button onclick="saveProfile()">Save</button>
+        </div>
+
+        <!-- Theme Settings -->
+        <div class="settings-card">
+            <h2>Theme</h2>
+
+            <label class="switch">
+                <input type="checkbox" id="themeToggle">
+                <span class="slider round"></span>
+            </label>
+            <p>Dark Mode</p>
+        </div>
+
+        <!-- Inventory Preferences -->
+        <div class="settings-card">
+            <h2>Inventory Preferences</h2>
+
+            <label>Default Category</label>
+            <select id="defaultCategory">
+                <option>Groceries</option>
+                <option>Fashion</option>
+                <option>Electronics</option>
+                <option>Medicine</option>
+            </select>
+
+            <label>Default Sorting</label>
+            <select id="defaultSort">
+                <option>Name</option>
+                <option>Price</option>
+                <option>Quantity</option>
+            </select>
+
+            <button onclick="savePreferences()">Save</button>
+        </div>
+
+        <!-- Danger Zone -->
+        <div class="settings-card danger">
+            <h2>Danger Zone</h2>
+            <button class="delete-btn" onclick="clearAllData()">Clear All Inventory Data</button>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="settings.js"></script>
+</body>
+</html>

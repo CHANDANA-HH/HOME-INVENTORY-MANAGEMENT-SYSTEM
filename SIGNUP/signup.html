@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNUP PAGE</title>
+   <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+    <div id="form-container">
+        <div id="header">
+            <h1><div id="sign">SIGN IN</div> <div>Your Details Here!</div></h1>
+        </div>
+        <div id="form">
+
+            <form action="" novalidate autocomplete="on"> 
+            <!-- Because we will validate through JS -->
+
+            <div class="form-group">
+                <label for="firstName">FirstName</label>
+                <input type="text" name="" id="firstName" placeholder="               Enter your first name">
+                <span class="error" id="firstError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="lastName">LastName</label>
+                <input type="text" name="" id="lastName" placeholder="            Enter your last name">
+                <span class="error" id="lastError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="mail">E-mail</label>
+                <input type="text" name="" id="mail" placeholder="               Enter your e-mail">
+                <span class="error" id="mailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="num">Phone Number</label>
+                <input type="text" name="" id="num" placeholder="                Enter your phone number">
+                <span class="error" id="numError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="pass">Password</label>
+                <input type="text" name="" id="pass" placeholder="                Enter your password">
+                <span class="error" id="passError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="cPass">Confirm Password</label>
+                <input type="text" name="" id="cPass" placeholder="               Confirm your password">
+                <span class="error" id="confirmError"></span>
+            </div>
+
+            <pre>
+            </pre>
+
+            <div id="button">
+                <button id="submit">Submit</button>
+               
+                <button id="Cancel">Cancel</button>
+
+            </div>
+
+            <div id="footer">
+                Already have an account?         <a href="../LOGIN/login.html">Login</a>
+            </div>
+
+
+
+
+
+
+
+        </form>
+        </div>
+    </div>
+
+
+
+    <script src="signup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN PAGE</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  
+    <div id="form-container">
+        <h1>LOGIN </h1>
+        <form action="" novalidate > 
+            <!-- Because we will validate through JS -->
+
+            <div id="form-group">
+                <label for="username">Username</label>
+                <input type="text" name="" id="username" placeholder="               Enter the username">
+                <span class="error" id="userError"></span>
+            </div>
+
+            <div id="form-group">
+                <label for="password">Password</label>
+                <input type="text" name="" id="password" placeholder="               Enter the password">
+                <span class="error" id="passError"></span>
+            </div>
+
+           
+
+
+            <div id="button">
+                <button id="submit">Submit</button>
+                <button id="Cancel">Cancel</button>
+
+            </div>
+            <div id="footer">
+                Don't have an account? <a href="../SIGNUP/signup.html">SignUp   </a>
+            </div>
+
+
+
+            <script src="login.js"></script>
+</body>
+</html>

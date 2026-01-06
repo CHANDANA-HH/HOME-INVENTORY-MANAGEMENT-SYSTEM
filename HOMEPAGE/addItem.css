@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: serif;
+    overflow-x: hidden;
+}
+
+main {
+    display: flex;
+}
+
+
+.sidebar {
+    width: 30%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.74);
+    color: white;
+    padding: 40px 20px;
+}
+
+.sidebar h1 {
+    font-size: 40px;
+    margin-bottom: 60px;
+}
+
+.sidebar ul li {
+    list-style: none;
+    margin: 40px 0;
+    font-size: 28px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+}
+
+.sidebar a:hover {
+    color: black;
+}
+
+
+.content {
+    width: 70%;
+    height: 100vh;
+    background-image: url("https://images.pexels.com/photos/6634143/pexels-photo-6634143.jpeg");
+    background-size: cover;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+
+.form-card {
+    width: 85%;
+    margin: 0 auto;
+    padding: 25px;
+    border: 3px solid black;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 48%;
+    height: 45px;
+    padding-left: 15px;
+    border-radius: 30px;
+    border: 1px solid black;
+    font-size: 17px;
+}
+
+.add-btn {
+    display: block;
+    margin: 20px auto 0;
+    height: 40px;
+    width: 150px;
+    font-size: 20px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+
+.add-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.table-container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+}
+
+table button {
+    width: 80px;
+    height: 35px;
+    border-radius: 10px;
+    font-size: 16px;
+    background: black;
+    color: white;
+}
+
+table button:hover {
+    background: white;
+    color: black;
+}
+
+
+.top-controls {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0 30px 0;
+}
+
+.top-controls input,
+.top-controls select {
+    height: 40px;
+    width: 240px;
+    border-radius: 25px;
+    border: 1px solid black;
+    padding-left: 15px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+#cart {
+    cursor: pointer;
+}

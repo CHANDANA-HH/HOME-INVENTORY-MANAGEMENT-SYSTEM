@@ -1,0 +1,125 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url("https://images.pexels.com/photos/9668533/pexels-photo-9668533.jpeg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+   
+    
+
+}
+
+#form-container
+{
+    height: 450px;
+    width:750px;
+    background-color: rgba(255, 255, 255, 0.56);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 150px;
+    left: 700px;
+    
+
+    line-height: 60px;
+
+    border:2px solid rgb(38, 21, 21);
+    border-radius: 50px;
+    position: fixed;
+    
+}
+
+#submit,#Cancel
+{
+    height:45px;
+    width: 150px;
+    border-radius: 30px;
+         border: 2px solid black;
+    
+}
+
+input
+{
+    
+    position: relative;
+    left: 35px;
+    
+    height: 40px;
+    width: 250px;
+    border-radius:50px;
+    
+    
+}
+
+label
+{
+    font-size: 20px;
+}
+h1
+{
+    position: relative;
+    top: -150px;
+    left: -10px;
+    font-size: 50px;
+     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+#form-group
+{
+    position: relative;
+    left: -130px;
+}
+
+
+#footer
+{
+    position: absolute;
+    right: 420px;
+    bottom: 5%;
+}
+#submit:hover,#Cancel:hover{
+    background-color: rgb(16, 12, 8);
+    color: white;
+}
+
+#button
+{
+    position: absolute;
+    left: 400px;
+    top: 70%;
+        
+
+}
+input
+{
+    position: relative;
+    right: 0px;
+     border: 2px solid black;
+}
+
+#userError
+{
+    position: relative;
+    left: 40px;
+    top: 5px;
+    font-size: 20px;
+}
+
+#passError
+{
+    position: relative;
+    left: 40px;
+    top: 8px;
+    font-size: 20px;
+}

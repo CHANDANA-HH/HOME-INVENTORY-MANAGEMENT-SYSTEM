@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inventory</title>
+
+    <link rel="stylesheet" href="addItem.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+    <main>
+       
+        <aside class="sidebar">
+            <h1>INVENTORY</h1>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="items.html">Item</a></li>
+                <li><a href="settings.html">Settings</a></li>
+                <li><a href="homepage.html">Home</a></li>
+            </ul>
+        </aside>
+
+      
+        <section class="content">
+
+            <h1 class="page-title">Home Inventory management System</h1>
+
+            <div class="top-controls">
+                <input type="text" id="searchItems" placeholder="Search Items Here">
+
+                <select id="topCategory">
+                    <option value="">Filter Category</option>
+                    <option>Groceries</option>
+                    <option>Fashion</option>
+                    <option>Medicine</option>
+                    <option>Electronics</option>
+                </select>
+
+                <div id="cart">
+                    <i class="fa-solid fa-basket-shopping fa-bounce fa-xl" ></i>
+                </div>
+            </div>
+
+
+            
+            <div class="form-card">
+
+                <div class="row">
+                    <input type="text" id="enterItemInput" placeholder="Enter Item...">
+                    <select id="filterCategory1Select">
+                        <option value="">Select Category</option>
+                        <option value="Groceries">Groceries</option>
+                        <option value="Medicines">Medicines</option>
+                        <option value="Fashion">Fashion</option>
+                        <option value="Electronics">Electronics</option>
+                    </select>
+                </div>
+
+                <div class="row">
+                    <input type="number" id="numberInput" placeholder="Number of Items">
+                    <input type="text" id="enterPriceInput" placeholder="Enter Price">
+                </div>
+
+                <button onclick="addData()" class="add-btn">Add Item</button>
+
+            </div>
+
+            
+            <div class="table-container">
+                <table id="tableData" border="1">
+                    <tr>
+                        <th>Item</th>
+                        <th>Number of Items</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Actions</th>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="additem.js"></script>
+
+</body>
+
+</html>

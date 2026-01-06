@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <i class="fa-brands fa-facebook" style="color: #2b4b82;"></i>
+            <i class="fa-brands fa-whatsapp" style="color: #32dc73;"></i>
+            <i class="fa-brands fa-instagram" style="color: #cb4da3;"></i>
+            <i class="fa-brands fa-snapchat" style="color: #FFD43B;"></i>
+        </div>
+        <div>
+            <button onclick="login()">LOGIN</button>
+            <button onclick="signup()">SIGNUP</button>
+
+        </div>
+    </nav>
+
+
+    <header>
+        <nav>
+            <div>
+                <img src="https://i.pinimg.com/736x/9b/94/5f/9b945fa978767532562b0420f64d9ee8.jpg" alt="" height="55px"
+                    width="58px">
+            </div>
+
+            <div>
+                <a href="">Home</a>
+                <a onclick=" addItem()">Add Items</a>
+                <a href="">Help</a>
+                <a href="">About Us</a>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <main>
+        <div>
+            <div>
+                <h1>HOME INVENTORY MANAGEMENT SYSTEM</h1>
+                <p>A Home Inventory Management System is a digital tool designed to help individuals and families keep
+                    track of all the items in their household. It allows users to catalog possessions, record purchase
+                    details, monitor quantities, track warranties, and organize items by category or location. Such
+                    systems improve organization, simplify insurance claims, prevent unnecessary purchases, and provide
+                    a quick overview of available resources at home. By digitizing home inventory, users can save time,
+                    reduce clutter, and make informed decisions about their belongings.</p>
+                <button>Search here</button>
+            </div>
+            <div>
+
+            </div>
+        </div>
+    </main>
+
+
+
+    <script>
+        function addItem() {
+            window.location.href = "addItem.html"
+        }
+
+        function login() {
+            window.location.href = "../LOGIN/login.html"
+        }
+        function signup() {
+            window.location.href = "../SIGNUP/signup.html"
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-image: url("https://images.pexels.com/photos/9668535/pexels-photo-9668535.jpeg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+   
+    
+
+}
+
+#form-container
+{
+    height: 600px;
+    width: 1350px;
+    background-color: rgba(255, 255, 255, 0.56);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 100px;
+    
+
+    line-height: 60px;
+
+    border:2px solid rgb(38, 21, 21);
+    border-radius: 50px;
+    position: fixed;
+    
+}
+#header
+{
+    position: relative;
+    right:200px; 
+    top:-20px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#form{
+    position: relative;
+    left: -50px;
+    font-size: 20px;
+}
+
+#firstName,#lastName,#mail,#num, #pass,#cPass
+{
+    height: 40px;
+    width: 250px;
+    border-radius:50px;
+    border: 2px solid black;
+    
+}
+
+#submit,#Cancel
+{
+    height:45px;
+    width: 150px;
+    border-radius: 30px;
+     border: 2px solid black;
+    
+}
+#submit:hover,#Cancel:hover{
+    background-color: rgb(16, 12, 8);
+    color: white;
+}
+
+#footer
+{
+    font-size: 15px;
+}
+
+
+input
+{
+    
+    position: absolute;
+    left: 255px;
+    
+    
+}
+a{
+    font-size: 20px;
+   
+}
+#firstError
+{
+    position: relative;
+    left: 420px;
+    top: -10px;
+    font-size: 20px;
+}
+#lastError
+{
+    position: relative;
+    left: 420px;
+    top: -8px;
+    font-size: 20px;
+}
+#mailError
+{
+    position: relative;
+    left: 450px;
+    top: -9px;
+    font-size: 20px;
+}
+#numError
+{
+    position: relative;
+    left: 390px;
+    
+    font-size: 20px;
+}
+#passError
+{
+    position: relative;
+    left: 430px;
+    top: -10px;
+    font-size: 20px;
+}
+#confirmError
+{
+    position: relative;
+    left: 360px;
+    top: -12px;
+    
+    font-size: 20px;
+} 
+
+#button
+{
+    position: relative;
+    left: 100px;
+    top: -30px;
+}
+#sign
+{
+    font-size: 80px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+
+
